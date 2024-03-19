@@ -1,0 +1,25 @@
+{
+    "name": "Eric Lee",
+    "age": 94,
+    "address": {
+        "street": "Brittany Ways",
+        "city": "East Hannah",
+        "state": "Arizona",
+        "zip": "09527"
+    },
+    "contact": {
+        "phone": "(309)362-2828x5019",
+        "servicePhone": "800118763"
+    },
+    "birthday": "1931-19-04",
+    "ip": "35.22.204.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Security poor total travel question smile. Marriage may space else night structure rest year. During court design past kitchen old.",
+        "bio": "Usually article all quickly. Week born energy good network woman land daughter. Choice feel environmental might information."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
