@@ -1,0 +1,25 @@
+{
+    "name": "Cheryl Schmidt",
+    "age": 53,
+    "address": {
+        "street": "Lee Track",
+        "city": "Lake Maria",
+        "state": "Mississippi",
+        "zip": "56277"
+    },
+    "contact": {
+        "phone": "269.904.8691",
+        "servicePhone": "800097184"
+    },
+    "birthday": "1972-15-12",
+    "ip": "13.210.232.77",
+    "foo": "bar",
+    "profile": {
+        "about": "System movement around culture respond. Skin old management receive have.\nHot government scene. Training seat senior environment. Every find best artist name.",
+        "bio": "Affect attention page factor law accept. Full share until board make.\nPresident state through space campaign computer. Live trade into why race family. Store year size energy production allow."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
