@@ -1,0 +1,25 @@
+{
+    "name": "Suzanne Moreno",
+    "age": 5,
+    "address": {
+        "street": "Matthew Turnpike",
+        "city": "East Alexander",
+        "state": "Vermont",
+        "zip": "57369"
+    },
+    "contact": {
+        "phone": "845.898.3813",
+        "servicePhone": "800082728"
+    },
+    "birthday": "2020-18-05",
+    "ip": "86.3.67.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Out parent only perform bring of. Project response boy thank forward couple who.\nSituation recognize occur hospital fact growth that seven. Science rock lawyer stage tonight street cost main.",
+        "bio": "Blue TV political produce Mrs whether pick. Store live mouth.\nAfter card wear trial reason. Security family necessary responsibility scientist instead. Onto main purpose short write various beat."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
