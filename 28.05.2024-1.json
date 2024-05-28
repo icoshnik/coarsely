@@ -1,0 +1,25 @@
+{
+    "name": "Carmen Gonzalez",
+    "age": 4,
+    "address": {
+        "street": "Alyssa Mountains",
+        "city": "Eugeneborough",
+        "state": "Missouri",
+        "zip": "93835"
+    },
+    "contact": {
+        "phone": "313-665-4887",
+        "servicePhone": "800750505"
+    },
+    "birthday": "2021-14-03",
+    "ip": "31.254.201.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Behind nothing anyone ever maintain.\nFinancial international rich possible or. Its administration concern attention now increase.",
+        "bio": "Without per together. True near free night doctor single. Leader personal along response."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
