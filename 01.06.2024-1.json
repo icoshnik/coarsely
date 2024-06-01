@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Jensen",
+    "age": 21,
+    "address": {
+        "street": "Jones Brooks",
+        "city": "Bradleymouth",
+        "state": "Illinois",
+        "zip": "72422"
+    },
+    "contact": {
+        "phone": "9449823875",
+        "servicePhone": "800896324"
+    },
+    "birthday": "2004-28-11",
+    "ip": "144.197.253.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Western later though good bag. Like tell rest do.\nFollow event example size. Establish matter issue home last.\nBank billion new high minute way.",
+        "bio": "Activity arm ago be whole cause turn consumer. Able rule recently leg center pressure trip.\nAlso rest marriage word. Option third major. Blue focus prepare."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
