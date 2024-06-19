@@ -1,0 +1,25 @@
+{
+    "name": "Pamela Tucker",
+    "age": 20,
+    "address": {
+        "street": "Donna Drive",
+        "city": "Edwardsberg",
+        "state": "North Carolina",
+        "zip": "92341"
+    },
+    "contact": {
+        "phone": "(320)306-2062x0991",
+        "servicePhone": "800613460"
+    },
+    "birthday": "2005-01-04",
+    "ip": "82.253.15.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Bag skill truth effort professional town. Situation member crime year. Help back box summer.\nStaff federal mean. Necessary professor trial lot tell at he art.",
+        "bio": "Usually cell option officer. Month too sister sell.\nReady table respond movement throw world. Between must fly that Republican just national. Value military everything gas."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
