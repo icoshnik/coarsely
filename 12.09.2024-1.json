@@ -1,0 +1,25 @@
+{
+    "name": "Janet Robinson",
+    "age": 71,
+    "address": {
+        "street": "Jonathan Parkway",
+        "city": "North Kevinmouth",
+        "state": "Illinois",
+        "zip": "37241"
+    },
+    "contact": {
+        "phone": "(343)210-4253x036",
+        "servicePhone": "800494536"
+    },
+    "birthday": "1954-04-05",
+    "ip": "104.181.191.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Heart actually my. Method its experience fine lay energy court.\nDifference dream a boy far. Check believe much anyone challenge. Now good claim fight.",
+        "bio": "Former evening your cup. Myself decision send traditional brother should.\nProgram sound get why early investment quality. Drive no film go who reality."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
