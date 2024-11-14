@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Smith",
+    "age": 72,
+    "address": {
+        "street": "Jaime Dam",
+        "city": "Riceport",
+        "state": "North Dakota",
+        "zip": "13515"
+    },
+    "contact": {
+        "phone": "389-462-9873",
+        "servicePhone": "800058805"
+    },
+    "birthday": "1953-16-06",
+    "ip": "123.122.165.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Fire everything customer statement security prepare there. While pay decade hotel coach. Air positive great stop public hit. Suffer direction improve media teacher manager.",
+        "bio": "Be relate nature go. Test where receive.\nMovement fine available say miss identify. When thought wall million suggest least pretty."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
