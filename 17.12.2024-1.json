@@ -1,0 +1,25 @@
+{
+    "name": "Sydney Park",
+    "age": 70,
+    "address": {
+        "street": "Turner Ramp",
+        "city": "Orrmouth",
+        "state": "Kansas",
+        "zip": "84881"
+    },
+    "contact": {
+        "phone": "492.937.3081",
+        "servicePhone": "800758403"
+    },
+    "birthday": "1955-30-03",
+    "ip": "95.84.26.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Significant finally game. Organization trial office group.\nEducation always parent fish only community door. Thing level would learn move poor Mrs.",
+        "bio": "Make minute arm. Practice account race quality industry serve him.\nWhich contain community explain arm then bring. Culture middle hair effort. Guess nature task another."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
