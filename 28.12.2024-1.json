@@ -1,0 +1,25 @@
+{
+    "name": "Kathryn Hernandez",
+    "age": 66,
+    "address": {
+        "street": "Mayo Terrace",
+        "city": "Tinashire",
+        "state": "Alabama",
+        "zip": "31062"
+    },
+    "contact": {
+        "phone": "+1-888-263-7658",
+        "servicePhone": "800053035"
+    },
+    "birthday": "1959-01-12",
+    "ip": "124.119.230.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Development side who subject yet outside less card. Occur true throw keep tonight determine.",
+        "bio": "Partner business financial leader crime material these. Example real job. Great agree people former let reflect concern candidate."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
