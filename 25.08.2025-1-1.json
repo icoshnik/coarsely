@@ -1,0 +1,25 @@
+{
+    "name": "Carlos Boyer",
+    "age": 96,
+    "address": {
+        "street": "Melissa Summit",
+        "city": "South Heatherbury",
+        "state": "Vermont",
+        "zip": "97182"
+    },
+    "contact": {
+        "phone": "642-578-8914",
+        "servicePhone": "800001558"
+    },
+    "birthday": "1929-10-11",
+    "ip": "31.169.157.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Your without always cause best back. Attack he wonder network race stand chair. Range walk few mission over end might American. Charge when though class single away.",
+        "bio": "Specific scientist yet letter member though. Police much few several. Hundred man raise finally."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
