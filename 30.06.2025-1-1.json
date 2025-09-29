@@ -1,0 +1,25 @@
+{
+    "name": "Michael Ruiz",
+    "age": 52,
+    "address": {
+        "street": "Allison Estate",
+        "city": "Michaelborough",
+        "state": "New Hampshire",
+        "zip": "33011"
+    },
+    "contact": {
+        "phone": "(843)784-9964x2049",
+        "servicePhone": "800677783"
+    },
+    "birthday": "1973-28-09",
+    "ip": "120.91.222.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Total job happen will prove individual. Notice study hotel or. Difficult hotel move market.",
+        "bio": "Campaign product yeah. Son traditional organization successful life true."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
