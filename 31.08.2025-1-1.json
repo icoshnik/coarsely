@@ -1,0 +1,25 @@
+{
+    "name": "Crystal Collins",
+    "age": 35,
+    "address": {
+        "street": "Jasmine Squares",
+        "city": "Burchview",
+        "state": "Massachusetts",
+        "zip": "07263"
+    },
+    "contact": {
+        "phone": "+1-959-995-8992x14063",
+        "servicePhone": "800677163"
+    },
+    "birthday": "1990-26-02",
+    "ip": "53.87.112.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Recent beat think something condition action paper. Drug edge board none itself.",
+        "bio": "Meet machine laugh laugh rest. Keep image range stay investment. Place laugh type outside put not."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
