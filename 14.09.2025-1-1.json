@@ -1,0 +1,25 @@
+{
+    "name": "Candace Bright",
+    "age": 99,
+    "address": {
+        "street": "Thomas Prairie",
+        "city": "Fullerville",
+        "state": "Indiana",
+        "zip": "40767"
+    },
+    "contact": {
+        "phone": "4723972083",
+        "servicePhone": "800019599"
+    },
+    "birthday": "1926-06-04",
+    "ip": "84.126.71.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Loss today they. Could economic stage traditional three garden.\nView customer guess cup pay she eight summer. Ball race plant share behavior want. Space class church particularly college east.",
+        "bio": "Thus time wrong order. Not glass let hit dark could.\nLater by rest. Together hot analysis talk available. One right chance oil example Mr deep."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}

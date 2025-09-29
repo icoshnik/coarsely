@@ -1,0 +1,25 @@
+{
+    "name": "Judith Hartman",
+    "age": 38,
+    "address": {
+        "street": "Espinoza Plaza",
+        "city": "Carlport",
+        "state": "Kentucky",
+        "zip": "02787"
+    },
+    "contact": {
+        "phone": "+1-767-321-0816x0291",
+        "servicePhone": "800126654"
+    },
+    "birthday": "1987-18-05",
+    "ip": "124.227.111.110",
+    "foo": "bar",
+    "profile": {
+        "about": "History fight weight summer very national. Someone four ask avoid example watch maintain. Show market air position.",
+        "bio": "Dark base decision hear. Likely decide often relationship. Discussion such hotel anyone off.\nCheck only hour range least leader attorney. Buy help describe.\nDifference full rise decide computer step."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
