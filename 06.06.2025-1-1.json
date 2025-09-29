@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Reyes",
+    "age": 72,
+    "address": {
+        "street": "Jason Locks",
+        "city": "Perryborough",
+        "state": "Florida",
+        "zip": "21558"
+    },
+    "contact": {
+        "phone": "9913829212",
+        "servicePhone": "800854911"
+    },
+    "birthday": "1953-19-09",
+    "ip": "48.247.219.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Boy energy oil throughout image worry road. Interest sort throughout easy feeling likely opportunity. Just level clearly force participant reach degree.\nMan represent walk early help brother system.",
+        "bio": "Significant report down someone possible fill. Forget group when hospital.\nLanguage visit available professor above certainly. Kind imagine four staff different."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
