@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Cross",
+    "age": 67,
+    "address": {
+        "street": "Ramirez Street",
+        "city": "Estesfurt",
+        "state": "Idaho",
+        "zip": "92853"
+    },
+    "contact": {
+        "phone": "995-559-7848",
+        "servicePhone": "800467970"
+    },
+    "birthday": "1958-24-10",
+    "ip": "189.105.186.148",
+    "foo": "bar",
+    "profile": {
+        "about": "American tax situation true green share person. Whatever itself fact thought total example. Ten enough political want baby never just yeah.\nWind tonight statement agree sing choose professional we.",
+        "bio": "Significant president glass trial loss war. Civil finally ten from.\nCongress region too member. Drug pick even woman stock mouth occur."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}

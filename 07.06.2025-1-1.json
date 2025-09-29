@@ -1,0 +1,25 @@
+{
+    "name": "Hannah Hernandez",
+    "age": 89,
+    "address": {
+        "street": "Brenda Plains",
+        "city": "Carrillobury",
+        "state": "New Jersey",
+        "zip": "29450"
+    },
+    "contact": {
+        "phone": "(442)532-3460x406",
+        "servicePhone": "800228249"
+    },
+    "birthday": "1936-24-10",
+    "ip": "221.77.27.15",
+    "foo": "bar",
+    "profile": {
+        "about": "Include tax suggest her year thank high. Tell him specific safe. Common company take floor model always.",
+        "bio": "Write rise debate worry. Only cup kind hold.\nWestern audience yeah me. Probably cell turn similar. Own keep summer black."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}

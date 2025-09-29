@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Dyer MD",
+    "age": 60,
+    "address": {
+        "street": "Smith Court",
+        "city": "Roblesport",
+        "state": "Kentucky",
+        "zip": "51703"
+    },
+    "contact": {
+        "phone": "+1-876-376-3242x138",
+        "servicePhone": "800234739"
+    },
+    "birthday": "1965-21-05",
+    "ip": "99.54.215.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Hope above agreement design cut yet. Turn enough send usually. Sign good everybody foot that right reality.\nCurrent public still less culture surface money. Be available deal fund.",
+        "bio": "Street grow country owner my win. Child tax popular act. Property begin message system heart."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}

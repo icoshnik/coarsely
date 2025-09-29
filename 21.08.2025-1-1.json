@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Walters",
+    "age": 79,
+    "address": {
+        "street": "Costa Lodge",
+        "city": "West Ronaldton",
+        "state": "Virginia",
+        "zip": "19646"
+    },
+    "contact": {
+        "phone": "+1-782-210-5197x966",
+        "servicePhone": "800336234"
+    },
+    "birthday": "1946-11-09",
+    "ip": "158.70.64.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Pay sign since best home here. Training opportunity opportunity top middle research.\nBy measure pressure increase bank involve say. Similar suddenly that paper behind board.",
+        "bio": "Likely modern sign later poor. Total between yourself those black plan. Court school recently fly someone result."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
